@@ -1,0 +1,258 @@
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fff5f8;
+    color: #444;
+}
+
+
+/* NAVIGATION BAR */
+
+header {
+    background-color: #ffffff;
+    padding: 20px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px #f3c5d5;
+}
+
+.logo {
+    color: #e75480;
+    font-size: 28px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #444;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e75480;
+}
+
+
+/* HOME SECTION */
+
+.hero {
+    background: linear-gradient(
+        135deg,
+        #ffe0eb,
+        #ffc1d6
+    );
+
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.profile-picture {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    box-shadow: 0 4px 15px #d98aa8;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #444;
+    margin-bottom: 10px;
+}
+
+.hero span {
+    color: #e75480;
+}
+
+.hero h2 {
+    color: #b83265;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+
+/* BUTTON */
+
+.btn {
+    display: inline-block;
+    background-color: #e75480;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #c93668;
+    transform: translateY(-3px);
+}
+
+
+/* ALL SECTIONS */
+
+section {
+    padding: 65px 10%;
+    text-align: center;
+}
+
+section h2 {
+    color: #e75480;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+
+/* ABOUT SECTION */
+
+.about {
+    background-color: white;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 2;
+    font-size: 16px;
+}
+
+
+/* SKILLS SECTION */
+
+#skills {
+    background-color: #fff5f8;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.skill {
+    background-color: white;
+    width: 210px;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #f2c4d4;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    transform: translateY(-8px);
+}
+
+.skill h3 {
+    color: #e75480;
+    margin-bottom: 12px;
+    font-size: 21px;
+}
+
+.skill p {
+    color: #777;
+    background-color: #ffe0eb;
+    display: inline-block;
+    padding: 6px 18px;
+    border-radius: 20px;
+}
+
+
+/* GOALS SECTION */
+
+.goals {
+    background-color: white;
+}
+
+.goals p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 2;
+    font-size: 16px;
+}
+
+
+/* CONTACT SECTION */
+
+.contact {
+    background-color: #ffe0eb;
+}
+
+.contact p {
+    line-height: 2;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #b83265;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    line-height: 2;
+}
+
+footer h3 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .profile-picture {
+        width: 140px;
+        height: 140px;
+    }
+
+    .skill {
+        width: 100%;
+    }
+
+    section {
+        padding: 45px 7%;
+    }
+}
